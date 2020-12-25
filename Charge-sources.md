@@ -11,3 +11,17 @@ Wikipedia media storage has various heraldic images, including vector ones. Imag
 
 * Link: [commons.wikimedia.org](https://commons.wikimedia.org/wiki/Category:SVG_coat_of_arms_elements_-_charges)
 * License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+## Mistholme
+Mistholme is author's compendium for medieval heraldry, with emphasis on its design and use in Medieval and Renaissance re-creation.
+
+* Link: [mistholme.com](http://mistholme.com/)
+* License: Not specified, so restrictive
+
+## The Book of Traceable Heraldic Art is
+The Book of Traceable Heraldic Art is a compilation of armorial illustrations intended to facilitate SCA device and badge design. There are currently 3,914 pages of illustrations grouped under 977 headings, and more are being added on a regular basis.
+
+Contains a lot of vector charges. Quality can be pretty low, but some charges are artistic enough. Generally should not be used as a source due to restrictive license, even non-commercial usage is not allowed.
+
+* Link: [heraldicart.org](http://heraldicart.org/)
+* License: [Restrictive](http://heraldicart.org/credits.html)
