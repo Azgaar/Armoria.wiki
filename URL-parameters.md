@@ -4,14 +4,16 @@ Here is a list of parameters you can add to URL in order to set generator option
 
 * `seed` - COA seed. Use like `azgaar.github.io/Armoria/?seed=123` replacing `123` with COA seed. Seed will provide the same COA till the next tool update, so if you need to save it permanently, use a different method.
 
-* `view` - if set to `1` and `coa` or `seed` is provided, Armoria will open in view-only mode, without UI rendered. Use it like `https://azgaar.github.io/Armoria/?view=1&size=400&coa={"t1":"or", "charges":[{"charge":"mascle","t":"vert","p":"jlh","size":0.7}]}`. View-only mode is designed for embedding COA into other sites, consider using the code below:
+* `view` - if set to `1` and `coa` or `seed` is provided, Armoria will open in view-only mode, without UI rendered. Use it like `https://azgaar.github.io/Armoria/?view=1&size=200&coa={"t1":"or", "charges":[{"charge":"mascle","t":"vert","p":"jlh","size":0.7}]}`. View-only mode is designed for embedding COA into other sites, consider using the code like below:
 
 ````
 <embed
-  type="image/svg+xml"
-  src="https://azgaar.github.io/Armoria/?view=1&size=400&coa={"t1":"or", "charges":[{"charge":"mascle","t":"vert","p":"jlh","size":0.7}]}"
-  width="200"
-  height="200">
+  type='image/svg+xml'
+  src='https://azgaar.github.io/Armoria/?view=1&size=200&coa={%22t1%22:%22or%22,%22charges%22:[{%22charge%22:%22mascle%22,%22t%22:%22vert%22,%22p%22:%22jlh%22,%22size%22:0.7}]}'
+  width='200'
+  height='200'>
 ````
+
+Please make sure URL is encoded and `size` is set for both ember element and as URL parameter (see below).
 
 * `size` - COA size for view-only mode, see above.
