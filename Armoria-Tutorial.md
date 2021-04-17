@@ -51,6 +51,13 @@ You can also change the shades of colors. Heraldry has no strict hue rules, i.e.
 
 Left pane allows to set probability of tincture selection on generation. As an example if probability is `metals 7, colours 10, stains 1, patterns 2`, it means that generation chance is 7/20 (35%) for metals and 1/20 (5%) for stains.
 
+**Gradient**: coat of arms gradient overlay.
+**Damasking**: decorative pattern upon shield.
+**Gallery**: gallery size, bigger means more smaller coats of arms will be displayed.
+**Border**: color and width of coat of arms border.
+**Background**: color of the working window.
+**Scale**: relative image size on download, e.g. 2 means image will be twice bigger than the displayed coat of arms.
+
 ## Charge upload
 
 
