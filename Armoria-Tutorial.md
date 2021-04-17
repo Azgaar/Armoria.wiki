@@ -12,6 +12,8 @@ Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit for
 
 ## Gallery mode
 
+<img src="https://user-images.githubusercontent.com/26469650/115127978-58bb6200-9fe3-11eb-9f03-03bc2be082a4.png" width="960"/>
+
 Once opened, Armoria shows up in *Gallery* mode. Hover the mouse over an individual image to get control buttons to re-generate 🎲, edit ✏️ and download 📥 the coat of arms.
 
 Top navigation pane allows to set preferences `[Options]`, re-generate the whole gallery `[Reroll]`, restore the previous one `[Rollback]`, download gallery in different formats `[Save]`, load custom charges to Armoria `[Upload]` and see legal information `[License]`.
@@ -20,6 +22,8 @@ One thing to note here is that saving in `png` and `jpeg` produces a single imag
 
 ## Options
 
+<img src="https://user-images.githubusercontent.com/26469650/115127977-5822cb80-9fe3-11eb-9d0e-37d0a9d11bc5.png" width="960"/>
+
 **Shield**: coat of arms or banner shape.
 
 Random shape is getting selected on each new roll. But the value is getting saved and `locked` once shape is manually changed via options. To unlock shield or any other option just click on a bookmark icon 🔖 next to the option.
@@ -27,6 +31,8 @@ Random shape is getting selected on each new roll. But the value is getting save
 *Please note that Middle Earth shapes are coming from the LotR props and hence I don't recommend to use them for commercial purposes.*
 
 **Tinctures**: coat of arms colors.
+
+<img src="https://user-images.githubusercontent.com/26469650/115127976-56f19e80-9fe3-11eb-85a2-4777aa7449f1.png" width="960"/>
 
 The core specific of heraldry is its simplicity, including a very limited number of available colors (tinctures). While you can add any number of custom colors, the default set is a time-proven historical artifact.
 
@@ -66,11 +72,19 @@ TBU.
 
 Armoria allows to upload custom raster and vector images as new charges. Custom charges can be used as default once, but won't be preserved on application refresh. 
 
+### Raster images
+
+<img src="https://user-images.githubusercontent.com/26469650/115127979-5a852580-9fe3-11eb-8e56-0fe647528b0a.png" width="960"/>
+
 Raster images are better to be in `png` format as it supports transparency. Charge will work the same as vector ones, but only available in their initial color. So if you need to upload a raster charge in specific color, use image editor to re-color it before uploading to Armoria.
 
 To load the image just drop the image to the upload screen or browse it from the disk. Once loaded, use `Size`, `Offset X` and `Offset Y` inputs to fit the image in the displayed rectangle. It will ensure charge is correctly positioned on random generation.
 
 You also have to provide a unique name, license information and select a category to add charge to. Then click `Add` and use the charge as any other in Edit mode.
+
+### Vector images
+
+<img src="https://user-images.githubusercontent.com/26469650/115127980-5a852580-9fe3-11eb-9b27-9f5745c44ef9.png" width="960"/>
 
 Vector images are a bit harder to work with, but if handled properly, they are smaller in size, scalable and can be colored inside Armoria. To make sure your `svg` image is in expected format, download the template file and open it in any text editor. It has comments showing how default charges are organized. Generally file should have root `g` element that Armoria will use to color and position the charge. Inner element should not have color specified. Only this root `g` element is getting loaded to Armoria.
 
