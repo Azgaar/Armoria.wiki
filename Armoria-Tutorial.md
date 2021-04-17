@@ -58,12 +58,28 @@ Left pane allows to set probability of tincture selection on generation. As an e
 **Background**: color of the working window.
 **Scale**: relative image size on download, e.g. 2 means image will be twice bigger than the displayed coat of arms.
 
+## Edit mode
+
+TBU.
+
 ## Charge upload
 
+Armoria allows to upload custom raster and vector images as new charges. Custom charges can be used as default once, but won't be preserved on application refresh. 
 
-## Edit mode
+Raster images are better to be in `png` format as it supports transparency. Charge will work the same as vector ones, but only available in their initial color. So if you need to upload a raster charge in specific color, use image editor to re-color it before uploading to Armoria.
+
+To load the image just drop the image to the upload screen or browse it from the disk. Once loaded, use `Size`, `Offset X` and `Offset Y` inputs to fit the image in the displayed rectangle. It will ensure charge is correctly positioned on random generation.
+
+You also have to provide a unique name, license information and select a category to add charge to. Then click `Add` and use the charge as any other in Edit mode.
+
+Vector images are a bit harder to work with, but if handled properly, they are smaller in size, scalable and can be colored inside Armoria. To make sure your `svg` image is in expected format, download the template file and open it in any text editor. It has comments showing how default charges are organized. Generally file should have root `g` element that Armoria will use to color and position the charge. Inner element should not have color specified. Only this root `g` element is getting loaded to Armoria.
+
+Once file is loaded, you can see `svg` markup and change `Tincture` select to make sure color is getting applied. If not, the change will be available only in its proper color. Use `Translate` and `Scale` inputs to fix the image into rectangle for a better result.
 
 ## Hotkeys
 
+TBU.
+
 ## License
 
+TBU.
