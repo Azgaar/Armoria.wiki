@@ -7,7 +7,7 @@ Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit for
 ![example1](https://armoria.herokuapp.com/png/160)
 ![example2](https://armoria.herokuapp.com/png/161)
 ![example3](https://armoria.herokuapp.com/png/162)
-![example4](https://armoria.herokuapp.com/png/159)
+![example4](https://armoria.herokuapp.com/png/158)
 ![example5](https://armoria.herokuapp.com/png/164)
 
 ## Gallery mode
