@@ -4,11 +4,11 @@ The tutorial covers *Armoria GUI* version, for *Armoria API* please check its [d
 
 Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) to get the latest updates and community help.
 
-![example1](https://armoria.herokuapp.com/png/160.001)
-![example2](https://armoria.herokuapp.com/png/160.002)
-![example3](https://armoria.herokuapp.com/png/160.003)
-![example4](https://armoria.herokuapp.com/png/160.004)
-![example5](https://armoria.herokuapp.com/png/160.005)
+![example1](https://armoria.herokuapp.com/png/160)
+![example2](https://armoria.herokuapp.com/png/161)
+![example3](https://armoria.herokuapp.com/png/162)
+![example4](https://armoria.herokuapp.com/png/163)
+![example5](https://armoria.herokuapp.com/png/164)
 
 ## Gallery mode
 
