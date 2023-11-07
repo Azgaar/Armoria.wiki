@@ -1,4 +1,4 @@
-_**Armoria**_ is a free tool that [procedurally generates](https://en.wikipedia.org/wiki/Procedural_generation) customizable heraldry images.
+_**Armoria**_ is a free tool that [procedurally generates](https://en.wikipedia.org/wiki/Procedural_generation) customizable heraldry images. See a short [video tutorial](https://youtu.be/zM45w3pox3M?si=DmR0jXi2TVOTovPI) if you prefer video format.
 
 The tutorial covers *Armoria GUI* version, for *Armoria API* please check its [documentation](https://github.com/Azgaar/armoria-api#readme).
 
