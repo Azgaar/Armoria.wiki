@@ -1,14 +1,14 @@
 _**Armoria**_ is a free tool that [procedurally generates](https://en.wikipedia.org/wiki/Procedural_generation) customizable heraldry images. See a short [video tutorial](https://youtu.be/zM45w3pox3M?si=DmR0jXi2TVOTovPI) if you prefer video format.
 
-The tutorial covers *Armoria GUI* version, for *Armoria API* please check its [documentation](https://github.com/Azgaar/armoria-api#readme).
+The tutorial covers *Armoria GUI* version, for *Armoria API* please check its [[documentation|Armoria-API]].
 
 Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) to get the latest updates and community help.
 
-![example1](https://armoria.herokuapp.com/png/160)
-![example2](https://armoria.herokuapp.com/png/161)
-![example3](https://armoria.herokuapp.com/png/162)
-![example4](https://armoria.herokuapp.com/png/158)
-![example5](https://armoria.herokuapp.com/png/164)
+![example1](https://armoria.vercel.app/api/png/160)
+![example2](https://armoria.vercel.app/api/png/161)
+![example3](https://armoria.vercel.app/api/png/162)
+![example4](https://armoria.vercel.app/api/png/158)
+![example5](https://armoria.vercel.app/api/png/164)
 
 ## Gallery mode
 
@@ -40,16 +40,16 @@ Heraldic colors can be split into 4 categories: metals, colours, furs and stains
 
 | Tincture | Type   | Represents   | Chance | Color                                                                                      |
 |----------|--------|--------------|--------|--------------------------------------------------------------------------------------------|
-| argent   | metal  | silver       |  ~25%  |![argent](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"argent"}) #fafafa    |
-| or       | metal  | gold         |  ~16%  |![or](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"or"}) #ffe066            |
-| gules    | colour | red          |  ~17%  |![gules](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"gules"}) #d7374a      |
-| sable    | colour | black        |  ~14%  |![sable](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"sable"}) #333333      |
-| azure    | colour | blue         |  ~14%  |![azure](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"azure"}) #377cd7      |
-| vert     | colour | green        |  ~7%   |![vert](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"vert"}) #26c061        |
-| purpure  | colour | purple       |  ~13%  |![purpure](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"purpure"}) #522d5b  |
-| murrey   | stain  | mulberry     |  ~1%   |![murrey](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"murrey"}) #85185b    |
-| sanguine | stain  |	blood red    |  ~1%   |![sanguine](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"sanguine"}) #b63a3a|
-| tenné    | stain  | tawny        |  ~1%   |![tenné](https://armoria.herokuapp.com/?format=png&size=16&coa={"t1":"tenné"}) #cc7f19      |
+| argent   | metal  | silver       |  ~25%  |![argent](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"argent"}) #fafafa    |
+| or       | metal  | gold         |  ~16%  |![or](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"or"}) #ffe066            |
+| gules    | colour | red          |  ~17%  |![gules](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"gules"}) #d7374a      |
+| sable    | colour | black        |  ~14%  |![sable](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"sable"}) #333333      |
+| azure    | colour | blue         |  ~14%  |![azure](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"azure"}) #377cd7      |
+| vert     | colour | green        |  ~7%   |![vert](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"vert"}) #26c061        |
+| purpure  | colour | purple       |  ~13%  |![purpure](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"purpure"}) #522d5b  |
+| murrey   | stain  | mulberry     |  ~1%   |![murrey](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"murrey"}) #85185b    |
+| sanguine | stain  |	blood red    |  ~1%   |![sanguine](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"sanguine"}) #b63a3a|
+| tenné    | stain  | tawny        |  ~1%   |![tenné](https://armoria.vercel.app/api?format=png&size=16&coa={"t1":"tenné"}) #cc7f19      |
 
 The tinctures option allows to add or remove metals, colours and stains, but not furs. In Armoria furs are unified with other patterns into a single category. Patterns are hard-coded and cannot be changed via options.
 
