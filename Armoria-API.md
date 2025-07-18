@@ -1,4 +1,4 @@
-# Armoria API
+## Presentation
 
 _API for **[Armoria](https://github.com/Azgaar/Armoria)** — procedural heraldry generator and editor._
 
@@ -12,13 +12,13 @@ API is hosted on _Vercel_. Please [contact me directly](mailto:maxganiev@yandex.
 ![example4](https://armoria.vercel.app/api/png/120.0004)
 ![example5](https://armoria.vercel.app/api/png/120.0005)
 
-Try it: [armoria.vercel.app/api?size=500&format=svg&seed=123](https://armoria.vercel.app/api/?size=500&format=svg&seed=123).
+Try it: [armoria.vercel.app/api?size=500&format=svg&seed=123](https://armoria.vercel.app/api?size=500&format=svg&seed=123).
 
-Remove seed to generate a random coat of arms: [armoria.vercel.app/api/?size=500&format=svg](https://armoria.vercel.app/api/?size=500&format=svg)
+Remove seed to generate a random coat of arms: [armoria.vercel.app/api?size=500&format=svg](https://armoria.vercel.app/api?size=500&format=svg)
 
 ## Basic usage
 
-#### Parameters
+### Parameters
 
 Basic usage is to request coat of arms generation with URL parameters:
 
@@ -40,29 +40,30 @@ If `seed` is not provided, the tool generates random 9-digits value. Omit `seed`
 
 `Seed` is getting parsed to lower case, so `Azgaar` will produce the same image as `azgaar`. A few symbols are not supported and get automatically replaced by underscore (`#`, `'`, ` `).
 
-#### Query attributes
+### Query attributes
 
 The same parameters (`format`, `size`, `seed`) can be used as query attributes. In this case parameters are not required:
 
 > armoria.vercel.app/api?`format=svg`&`size=200`&`seed=123456789`
 
-Attributes that are supported only in query format are `coa`, `shield` and colors.
+Attributes that are supported only in query format are `coa` and `colors`.
 
 - **coa:** `string` | <small>supersedes `seed`</small>
+  - `shield`: shape of the shield (default: `heater`)
+  - `zoom`: zoom level (default: 1)
   - `t1`: field tincture or pattern (fur)
   - `division`: object with `division`, `t` and `line` attributes
-  - `ordinaries`: array with `ordinary`, `t`, `line` and `size` attributes
-  - `charges`: array with `charge`, `t`, `p`, `size`, `sinister` and `reversed` attributes
+  - `ordinaries`: array with `ordinary`, `t`, `line`, `divided`, `size`, `x`, `y`, `angle`, `above` and `stroke` attributes
+  - `charges`: array with `charge`, `t`, `t2`, `t3`, `p`, `divided`, `size`, `x`, `y`, `angle`, `stroke`, `reversed`, `sinister`, `layered` and `outside` attributes
+  - `inscriptions`: array with `text`, `font`, `bold`, `italic`, `size`, `spacing`, `color`, `path` and `shadow` attributes
 
 API can skip procedural generation and render specific coat of arms (`coa`). Attribute accepts json object [encoded](https://meyerweb.com/eric/tools/dencoder/) for URL usage.
 
 To get coa string open [Armoria GUI](https://armoria.vercel.app), edit coat of arms as you want and then click on `Save` → `Copy COA string`. It will copy coa string to your clipboard.
 
-- **shield:** `string` | <small>default:</small> `random`
+Armoria supports >40 shield shapes. Any of them can be used via API if exact name is passed as `shield` attribute. Available shapes:
 
-Armoria supports >40 shield shapes. Any ot them can be used via API if exact name is passed as `shield` attribute. Available shapes:
-
-`heater` | `spanish` | `french` | `horsehead` | `horsehead2` | `polish` | `hessen` | `swiss` | `boeotian` | `roman` | `kite` | `oldFrench` | `renaissance` | `baroque` | `targe` | `targe2` | `pavise` | `wedged` | `round` | `oval` | `vesicaPiscis` | `square` | `diamond` | `no` | `flag` | `pennon` | `guidon` | `banner` | `dovetail` | `gonfalon` | `pennant` | `fantasy1` | `fantasy2` | `fantasy3` | `fantasy4` | `fantasy5` | `noldor` | `gondor` | `easterling` | `erebor` | `ironHills` | `urukHai` | `moriaOrc`
+`heater` | `spanish` | `french` | `horsehead` | `horsehead2` | `polish` | `hessen` | `swiss` | `boeotian` | `roman` | `kite` | `oldFrench` | `renaissance` | `baroque` | `targe` | `targe2` | `pavise` | `wedged` | `embowed` | `round` | `oval` | `vesicaPiscis` | `square` | `diamond` | `hexagon` | `no` | `flag` | `pennon` | `guidon` | `banner` | `dovetail` | `gonfalon` | `pennant` | `fantasy1` | `fantasy2` | `fantasy3` | `fantasy4` | `fantasy5` | `noldor` | `gondor` | `easterling` | `erebor` | `ironHills` | `urukHai` | `moriaOrc`
 
 ### Custom colors
 
@@ -154,9 +155,3 @@ Claim or reclaim name `test2` with password `secret123`:
 Unclaim name `test2` using password `secret123`:
 
 > [armoria.vercel.app/api/unclaim/test2/secret123](https://armoria.vercel.app/api/unclaim/test2/secret123)
-
-## License
-
-The code is distributed under [MIT](https://opensource.org/licenses/MIT).
-
-Simple svg shapes and charges are self-made and available under [CC0](https://creativecommons.org/share-your-work/public-domain/cc0/). Complex charges are historical, svg renders are coming from [WappenWiki](http://wappenwiki.org) and available for non-commercial use under [CC3](https://creativecommons.org/licenses/by-nc/3.0/). Source info is added to svg files. All images are manually optimized by me.
