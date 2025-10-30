@@ -4,12 +4,6 @@ The tutorial covers *Armoria GUI* version, for *Armoria API* please check its [[
 
 Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) to get the latest updates and community help.
 
-![example1](https://armoria.vercel.app/api/png/160)
-![example2](https://armoria.vercel.app/api/png/161)
-![example3](https://armoria.vercel.app/api/png/162)
-![example4](https://armoria.vercel.app/api/png/158)
-![example5](https://armoria.vercel.app/api/png/164)
-
 ## Gallery mode
 
 <img src="https://user-images.githubusercontent.com/26469650/115127978-58bb6200-9fe3-11eb-9f03-03bc2be082a4.png" width="960"/>
