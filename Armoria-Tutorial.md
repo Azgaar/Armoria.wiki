@@ -83,10 +83,10 @@ You also have to provide a unique name, license information and select a categor
 Vector images are a bit harder to work with, but if handled properly, they are smaller in size, scalable and can be colored inside Armoria. To make sure your `svg` image is in expected format, download the template file and open it in any text editor. It has comments showing how default charges are organized. Generally file should have root `g` element that Armoria will use to color and position the charge. Inner element should not have color specified. Only this root `g` element is getting loaded to Armoria.
 
 Additionally, some specific features can be enabled by defining a `class` attribute for some inner elements in the `svg`. The possible values are:
-- secondary: the element will be colored using the second color channel
-- tertiary: the element will be colored using the third color channel
-- pseudostroke: the element will be considered as a stroke
-- background (can be used with previous values): the element will be considered as background, allowing intertwined charges
+- `secondary`: the element will be colored using the second color channel
+- `tertiary`: the element will be colored using the third color channel
+- `pseudostroke`: the element will be considered as a stroke
+- `background` (can be used with previous values): the element will be considered as background, allowing intertwined charges
 
 Once file is loaded, you can see `svg` markup and change `Tincture` select to make sure color is getting applied. If not, the change will be available only in its proper color. Use `Translate` and `Scale` inputs to fix the image into rectangle for a better result.
 
